@@ -31,7 +31,7 @@ function CareTeam() {
         ))}
       </div>
       <p>
-        <strong className="text-ink">5 neonatologists</strong>
+        <strong className="text-ink">6 neonatologists</strong>
         <br />
         on call 24 × 7 × 365
       </p>
@@ -50,7 +50,7 @@ export function Hero() {
           </h1>
           <p className="text-xl text-muted">
             Since 2015, MAAHI has been the first dedicated neonatal centre of Saurashtra and Kutch -
-            a 42-bed Level III NICU where five full-time neonatologists care for premature and
+            a 42-bed Level III NICU for premature and
             critically ill babies around the clock.
           </p>
           <div className="flex flex-wrap gap-3.5">
