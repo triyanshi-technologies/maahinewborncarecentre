@@ -33,7 +33,7 @@ function CareTeam() {
       <p>
         <strong className="text-ink">6 neonatologists</strong>
         <br />
-        on call 24 × 7 × 365
+        Expert care, 24 × 7 × 365
       </p>
     </div>
   );
@@ -49,9 +49,7 @@ export function Hero() {
             Advanced Level III NICU &amp; <span className="text-pink">newborn care</span> in Rajkot
           </h1>
           <p className="text-xl text-muted">
-            Since 2015, MAAHI has been the first dedicated neonatal centre of Saurashtra and Kutch -
-            a 42-bed Level III NICU for premature and
-            critically ill babies around the clock.
+            Since 2015, MAAHI has been Saurashtra and Kutch's first dedicated neonatal care centre, offering advanced Level III NICU facilities and specialised care for premature and critically ill newborns.
           </p>
           <div className="flex flex-wrap gap-3.5">
             <ButtonLink href="/contact">
