@@ -18,7 +18,7 @@ export const outcomes: Outcome[] = [
 ];
 
 export const aboutHighlights = [
-  "Six full-time, fellowship-trained neonatologists",
+  "Six full-time neonatologists",
   "First centre in the region to offer inhaled nitric oxide",
   "Whole-body cooling, high-frequency and conventional ventilation",
   "Active academic and training programmes for newborn care",
