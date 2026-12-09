@@ -63,7 +63,7 @@ export function AboutSection() {
           </Heading>
           <p>
             MAAHI stands for Medical Academy and Advanced Healthcare Institute. Established in 2015
-            as the first exclusive neonatal centre in Saurashtra and Kutch, we combine a fully
+            as the first exclusive neonatal centre in Saurashtra and Kutch, we offer a fully
             equipped Level III NICU with a team of neonatologists who are available 24 × 7 × 365.
           </p>
           <Checklist items={aboutHighlights} />
