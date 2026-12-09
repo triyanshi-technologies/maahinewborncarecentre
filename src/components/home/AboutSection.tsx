@@ -7,6 +7,16 @@ import { Section } from "@/components/ui/Section";
 import { Eyebrow, Heading, Stack } from "@/components/ui/Typography";
 import { StatTile } from "./StatTile";
 
+// The first letters spell out M-A-A-H-I and are highlighted in the heading.
+const acronymWords = [
+  { word: "Medical", initial: true },
+  { word: "Academy", initial: true },
+  { word: "and", initial: false },
+  { word: "Advanced", initial: true },
+  { word: "Healthcare", initial: true },
+  { word: "Institute", initial: true },
+];
+
 const collageSizes = "(min-width: 961px) 25vw, (min-width: 641px) 50vw, 100vw";
 
 export function AboutSection() {
@@ -36,7 +46,20 @@ export function AboutSection() {
         <Stack>
           <Eyebrow>About MAAHI</Eyebrow>
           <Heading>
-            Not just a hospital - a Medical Academy and Advanced Healthcare Institute
+            Not just a hospital - a{" "}
+            {acronymWords.map(({ word, initial }, i) => (
+              <span key={word}>
+                {initial ? (
+                  <>
+                    <span className="text-pink">{word[0]}</span>
+                    {word.slice(1)}
+                  </>
+                ) : (
+                  word
+                )}
+                {i < acronymWords.length - 1 ? " " : ""}
+              </span>
+            ))}
           </Heading>
           <p>
             MAAHI stands for Medical Academy and Advanced Healthcare Institute. Established in 2015
